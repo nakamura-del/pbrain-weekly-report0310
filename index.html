@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>P-Brain 週間レポート（2026/03/02〜2026/03/08）</title>
+<style>
+  :root{
+    --bg:#060B16;
+    --panel:#0B1222;
+    --panel2:#0E1A32;
+    --line:rgba(255,255,255,.10);
+    --text:#EAF0FF;
+    --muted:rgba(234,240,255,.72);
+    --good:#7CFFB2;
+    --bad:#FF7A7A;
+    --warn:#FFD166;
+    --same:#B8C2D8;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:linear-gradient(180deg,#050914 0%,#091224 100%);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Segoe UI",sans-serif;
+  }
+  .wrap{max-width:1420px;margin:0 auto;padding:28px 16px 40px}
+  .hero{
+    background:linear-gradient(135deg,rgba(139,211,221,.16),rgba(110,168,255,.08));
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:24px;
+    box-shadow:0 16px 40px rgba(0,0,0,.28);
+  }
+  .title{font-size:28px;font-weight:800;letter-spacing:.02em;margin:0 0 8px}
+  .sub{font-size:14px;color:var(--muted);margin:0}
+  .section{
+    background:rgba(11,18,34,.9);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    margin-top:20px;
+  }
+  .section h2{margin:0 0 14px;font-size:22px}
+  .kpi-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:16px}
+  .kpi{
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.025));
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:12px 12px 10px;
+    min-height:82px;
+  }
+  .kpi .label{font-size:12px;color:var(--muted);margin-bottom:10px}
+  .kpi .value{font-size:24px;font-weight:800;line-height:1.05}
+  .scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+  table{width:100%;border-collapse:collapse;min-width:1260px;background:rgba(255,255,255,.02)}
+  th,td{padding:10px 10px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:middle;white-space:nowrap}
+  th{position:sticky;top:0;background:#10203d;color:#d8e8ff;text-align:left;font-weight:700}
+  tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+  .rank-col{text-align:center;width:56px}
+  .machine{font-weight:700}
+  .release,.week{text-align:center}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .badge{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:22px;padding:0 8px;border-radius:999px;font-size:12px;font-weight:800;margin-left:8px;vertical-align:middle}
+  .badge.new{background:rgba(255,209,102,.16);color:var(--warn);border:1px solid rgba(255,209,102,.36)}
+  .badge.up{background:rgba(124,255,178,.14);color:var(--good);border:1px solid rgba(124,255,178,.34)}
+  .badge.down{background:rgba(255,122,122,.14);color:var(--bad);border:1px solid rgba(255,122,122,.34)}
+  .badge.same{background:rgba(184,194,216,.12);color:var(--same);border:1px solid rgba(184,194,216,.24)}
+  .meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+  .meta span{font-size:12px;color:var(--muted);padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+  .top-title{font-size:16px;font-weight:800;margin:10px 0 12px}
+  @media (max-width:760px){
+    .wrap{padding:16px 12px 28px}
+    .title{font-size:22px}
+    .section{padding:14px}
+    .kpi-grid{grid-template-columns:repeat(2,1fr)}
+    .kpi .value{font-size:20px}
+    table{min-width:1180px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <h1 class="title">P-Brain 週間レポート</h1>
+    <p class="sub">期間：2026/03/02〜2026/03/08</p>
+    <div class="meta">
+      <span>対象：4円パチンコ / 20円スロット</span>
+      <span>順位変動：先々週比（NEW / ▲ / ▼ / →）</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>4円パチンコ 全体平均</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">打込</div><div class="value">11,513</div></div>
+      <div class="kpi"><div class="label">玉粗利</div><div class="value">0.336</div></div>
+      <div class="kpi"><div class="label">台粗利</div><div class="value">3,868</div></div>
+      <div class="kpi"><div class="label">台売上</div><div class="value">23,577</div></div>
+      <div class="kpi"><div class="label">玉単価</div><div class="value">2.048</div></div>
+      <div class="kpi"><div class="label">利益率</div><div class="value">16.41%</div></div>
+    </div>
+    <div class="top-title">4円パチンコ TOP15</div>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th class="rank-col">順位</th>
+            <th>機種</th>
+            <th>発売日</th>
+            <th>経過週</th>
+            <th>打込</th>
+            <th>玉粗利</th>
+            <th>台粗利</th>
+            <th>台売上</th>
+            <th>玉単価</th>
+            <th>打込シェア</th>
+            <th>台粗利シェア</th>
+            <th>台売上シェア</th>
+            <th>台数シェア</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="rank-col">1</td><td class="machine">e魔法少女まどか☆マギカ3LPM1 <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">35,561</td><td class="num">0.285</td><td class="num">10,122</td><td class="num">79,032</td><td class="num">2.222</td><td class="num">3.11%</td><td class="num">2.63%</td><td class="num">3.37%</td><td class="num">1.01%</td></tr>
+          <tr><td class="rank-col">2</td><td class="machine">e甲鉄城のカバネリ2 GFEA <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">30,675</td><td class="num">0.436</td><td class="num">13,381</td><td class="num">74,811</td><td class="num">2.439</td><td class="num">2.86%</td><td class="num">3.72%</td><td class="num">3.41%</td><td class="num">1.08%</td></tr>
+          <tr><td class="rank-col">3</td><td class="machine">eワンパンマン〜正義執行〜LM10 <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">29,047</td><td class="num">0.317</td><td class="num">9,213</td><td class="num">61,693</td><td class="num">2.124</td><td class="num">0.64%</td><td class="num">0.61%</td><td class="num">0.66%</td><td class="num">0.25%</td></tr>
+          <tr><td class="rank-col">4</td><td class="machine">eアグネスドライブEHLT <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">25,447</td><td class="num">0.676</td><td class="num">17,200</td><td class="num">61,227</td><td class="num">2.406</td><td class="num">0.35%</td><td class="num">0.70%</td><td class="num">0.41%</td><td class="num">0.16%</td></tr>
+          <tr><td class="rank-col">5</td><td class="machine">P/Re:ゼロから始める異世界生活season2/A10 <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">24,841</td><td class="num">0.353</td><td class="num">8,779</td><td class="num">54,502</td><td class="num">2.194</td><td class="num">1.19%</td><td class="num">1.25%</td><td class="num">1.28%</td><td class="num">0.55%</td></tr>
+          <tr><td class="rank-col">6</td><td class="machine">e牙狼トリプルバーストRF <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">24,522</td><td class="num">0.486</td><td class="num">11,914</td><td class="num">54,614</td><td class="num">2.227</td><td class="num">1.47%</td><td class="num">2.13%</td><td class="num">1.60%</td><td class="num">0.69%</td></tr>
+          <tr><td class="rank-col">7</td><td class="machine">eフィーバーダンベル何キロ持てる？2F <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">24,192</td><td class="num">0.409</td><td class="num">9,898</td><td class="num">58,141</td><td class="num">2.403</td><td class="num">0.65%</td><td class="num">0.79%</td><td class="num">0.76%</td><td class="num">0.31%</td></tr>
+          <tr><td class="rank-col">8</td><td class="machine">P/Re:ゼロから始める異世界生活season2/M04 <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">22,227</td><td class="num">0.457</td><td class="num">10,156</td><td class="num">50,791</td><td class="num">2.285</td><td class="num">0.82%</td><td class="num">1.12%</td><td class="num">0.92%</td><td class="num">0.43%</td></tr>
+          <tr><td class="rank-col">9</td><td class="machine">P戦国乙女7 LOYU1 <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">21,886</td><td class="num">0.288</td><td class="num">6,305</td><td class="num">38,081</td><td class="num">1.740</td><td class="num">0.60%</td><td class="num">0.51%</td><td class="num">0.51%</td><td class="num">0.31%</td></tr>
+          <tr><td class="rank-col">10</td><td class="machine">P大海物語5スペシャルALTA <span class="badge down">▼</span></td><td class="release">2024/11/04</td><td class="week">69</td><td class="num">21,856</td><td class="num">0.141</td><td class="num">3,086</td><td class="num">33,273</td><td class="num">1.522</td><td class="num">4.56%</td><td class="num">1.92%</td><td class="num">3.39%</td><td class="num">2.40%</td></tr>
+          <tr><td class="rank-col">11</td><td class="machine">P防振り1機振り129verFVZ <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">20,835</td><td class="num">0.419</td><td class="num">8,725</td><td class="num">45,766</td><td class="num">2.197</td><td class="num">0.25%</td><td class="num">0.31%</td><td class="num">0.26%</td><td class="num">0.14%</td></tr>
+          <tr><td class="rank-col">12</td><td class="machine">e新世紀エヴァンゲリオン17 はじまりの記憶R <span class="badge down">▼</span></td><td class="release">2025/12/21</td><td class="week">11</td><td class="num">19,201</td><td class="num">0.295</td><td class="num">5,671</td><td class="num">45,706</td><td class="num">2.380</td><td class="num">7.94%</td><td class="num">6.98%</td><td class="num">9.23%</td><td class="num">4.76%</td></tr>
+          <tr><td class="rank-col">13</td><td class="machine">e大海物語5スペシャルELTA4 <span class="badge down">▼</span></td><td class="release">2024/11/04</td><td class="week">69</td><td class="num">18,940</td><td class="num">0.149</td><td class="num">2,823</td><td class="num">29,696</td><td class="num">1.568</td><td class="num">0.27%</td><td class="num">0.12%</td><td class="num">0.20%</td><td class="num">0.16%</td></tr>
+          <tr><td class="rank-col">14</td><td class="machine">e牙狼12XX-MJ <span class="badge down">▼</span></td><td class="release">2025/08/03</td><td class="week">31</td><td class="num">18,268</td><td class="num">0.309</td><td class="num">5,651</td><td class="num">42,389</td><td class="num">2.320</td><td class="num">4.85%</td><td class="num">4.47%</td><td class="num">5.49%</td><td class="num">3.06%</td></tr>
+          <tr><td class="rank-col">15</td><td class="machine">e東京喰種W <span class="badge down">▼</span></td><td class="release">2025/04/20</td><td class="week">46</td><td class="num">17,909</td><td class="num">0.306</td><td class="num">5,482</td><td class="num">40,322</td><td class="num">2.251</td><td class="num">7.91%</td><td class="num">7.20%</td><td class="num">8.69%</td><td class="num">5.08%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>20円スロット 全体平均</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">打込</div><div class="value">10,098</div></div>
+      <div class="kpi"><div class="label">玉粗利</div><div class="value">0.342</div></div>
+      <div class="kpi"><div class="label">台粗利</div><div class="value">3,449</div></div>
+      <div class="kpi"><div class="label">台売上</div><div class="value">28,249</div></div>
+      <div class="kpi"><div class="label">玉単価</div><div class="value">2.797</div></div>
+      <div class="kpi"><div class="label">利益率</div><div class="value">12.21%</div></div>
+    </div>
+    <div class="top-title">20円スロット TOP15</div>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th class="rank-col">順位</th>
+            <th>機種</th>
+            <th>発売日</th>
+            <th>経過週</th>
+            <th>打込</th>
+            <th>玉粗利</th>
+            <th>台粗利</th>
+            <th>台売上</th>
+            <th>玉単価</th>
+            <th>打込シェア</th>
+            <th>台粗利シェア</th>
+            <th>台売上シェア</th>
+            <th>台数シェア</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="rank-col">1</td><td class="machine">L甲鉄城のカバネリ 海門決戦XX <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">25,933</td><td class="num">0.372</td><td class="num">9,648</td><td class="num">72,092</td><td class="num">2.780</td><td class="num">8.50%</td><td class="num">9.26%</td><td class="num">8.45%</td><td class="num">3.31%</td></tr>
+          <tr><td class="rank-col">2</td><td class="machine">Lうみねこのなく頃に2A1 <span class="badge down">▼</span></td><td class="release">2026/02/01</td><td class="week">5</td><td class="num">20,780</td><td class="num">0.054</td><td class="num">1,119</td><td class="num">31,903</td><td class="num">1.535</td><td class="num">0.38%</td><td class="num">0.06%</td><td class="num">0.21%</td><td class="num">0.19%</td></tr>
+          <tr><td class="rank-col">3</td><td class="machine">LB/スマスロサンダーVHA <span class="badge new">NEW</span></td><td class="release">2026/03/01</td><td class="week">1</td><td class="num">17,030</td><td class="num">0.175</td><td class="num">2,987</td><td class="num">33,263</td><td class="num">1.953</td><td class="num">1.01%</td><td class="num">0.52%</td><td class="num">0.70%</td><td class="num">0.60%</td></tr>
+          <tr><td class="rank-col">4</td><td class="machine">L炎炎ノ消防隊2 <span class="badge down">▼</span></td><td class="release">2026/02/01</td><td class="week">5</td><td class="num">16,772</td><td class="num">0.587</td><td class="num">9,845</td><td class="num">55,852</td><td class="num">3.330</td><td class="num">2.53%</td><td class="num">4.34%</td><td class="num">3.01%</td><td class="num">1.52%</td></tr>
+          <tr><td class="rank-col">5</td><td class="machine">Lスマスロ攻殻機動隊ZS <span class="badge down">▼</span></td><td class="release">2026/02/01</td><td class="week">5</td><td class="num">16,348</td><td class="num">0.504</td><td class="num">8,235</td><td class="num">53,022</td><td class="num">3.243</td><td class="num">1.37%</td><td class="num">2.02%</td><td class="num">1.59%</td><td class="num">0.85%</td></tr>
+          <tr><td class="rank-col">6</td><td class="machine">Lスマスロ北斗の拳 転生の章2 MW <span class="badge down">▼</span></td><td class="release">2026/01/04</td><td class="week">9</td><td class="num">14,303</td><td class="num">0.288</td><td class="num">4,124</td><td class="num">49,516</td><td class="num">3.462</td><td class="num">6.75%</td><td class="num">5.70%</td><td class="num">8.35%</td><td class="num">4.77%</td></tr>
+          <tr><td class="rank-col">7</td><td class="machine">SマイジャグラーV KD <span class="badge down">▼</span></td><td class="release">2021/12/05</td><td class="week">222</td><td class="num">13,439</td><td class="num">0.210</td><td class="num">2,826</td><td class="num">23,421</td><td class="num">1.743</td><td class="num">10.94%</td><td class="num">6.73%</td><td class="num">6.81%</td><td class="num">8.22%</td></tr>
+          <tr><td class="rank-col">8</td><td class="machine">SBニューキングハナハナVPA-30 <span class="badge down">▼</span></td><td class="release">2026/01/04</td><td class="week">9</td><td class="num">12,565</td><td class="num">0.150</td><td class="num">1,884</td><td class="num">23,106</td><td class="num">1.839</td><td class="num">1.29%</td><td class="num">0.57%</td><td class="num">0.85%</td><td class="num">1.04%</td></tr>
+          <tr><td class="rank-col">9</td><td class="machine">L東京喰種CT <span class="badge down">▼</span></td><td class="release">2025/02/02</td><td class="week">57</td><td class="num">12,428</td><td class="num">0.381</td><td class="num">4,729</td><td class="num">47,661</td><td class="num">3.835</td><td class="num">4.32%</td><td class="num">4.81%</td><td class="num">5.92%</td><td class="num">3.51%</td></tr>
+          <tr><td class="rank-col">10</td><td class="machine">S/沖ドキ!BLACK/XA <span class="badge same">→</span></td><td class="release">2024/12/01</td><td class="week">66</td><td class="num">11,523</td><td class="num">0.555</td><td class="num">6,393</td><td class="num">43,307</td><td class="num">3.758</td><td class="num">1.26%</td><td class="num">2.05%</td><td class="num">1.69%</td><td class="num">1.10%</td></tr>
+          <tr><td class="rank-col">11</td><td class="machine">L/ハナビ/KM <span class="badge down">▼</span></td><td class="release">2026/02/01</td><td class="week">5</td><td class="num">11,219</td><td class="num">0.264</td><td class="num">2,966</td><td class="num">20,209</td><td class="num">1.801</td><td class="num">1.18%</td><td class="num">0.91%</td><td class="num">0.76%</td><td class="num">1.06%</td></tr>
+          <tr><td class="rank-col">12</td><td class="machine">Sドラゴンハナハナ〜閃光〜SP-30 <span class="badge up">▲</span></td><td class="release">2023/12/17</td><td class="week">116</td><td class="num">10,950</td><td class="num">0.178</td><td class="num">1,953</td><td class="num">17,012</td><td class="num">1.754</td><td class="num">0.53%</td><td class="num">0.27%</td><td class="num">0.29%</td><td class="num">0.49%</td></tr>
+          <tr><td class="rank-col">13</td><td class="machine">SキングハナハナSP-30 <span class="badge up">▲</span></td><td class="release">2023/03/19</td><td class="week">155</td><td class="num">10,883</td><td class="num">0.171</td><td class="num">1,859</td><td class="num">17,904</td><td class="num">1.645</td><td class="num">2.03%</td><td class="num">1.01%</td><td class="num">1.19%</td><td class="num">1.88%</td></tr>
+          <tr><td class="rank-col">14</td><td class="machine">Lスマスロ真北斗無双FS <span class="badge new">NEW</span></td><td class="release">2024/07/07</td><td class="week">87</td><td class="num">10,690</td><td class="num">1.038</td><td class="num">11,100</td><td class="num">39,536</td><td class="num">3.698</td><td class="num">0.02%</td><td class="num">0.07%</td><td class="num">0.03%</td><td class="num">0.02%</td></tr>
+          <tr><td class="rank-col">15</td><td class="machine">L Re:ゼロから始める異世界生活Season2PA5 <span class="badge up">▲</span></td><td class="release">2024/10/20</td><td class="week">72</td><td class="num">10,603</td><td class="num">0.554</td><td class="num">5,878</td><td class="num">39,501</td><td class="num">3.725</td><td class="num">0.03%</td><td class="num">0.05%</td><td class="num">0.04%</td><td class="num">0.03%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- 20円スロット除外: LバチスロDD4DJB / LバイオハザードヴェンデッタFK / L DISCUPウルトラリミックスXR は打込シェア・台売上シェア・台数シェアのいずれかが0.02%未満のため除外 -->
+  </section>
+</div>
+</body>
+</html>
